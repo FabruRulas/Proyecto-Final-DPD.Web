@@ -1,0 +1,650 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DPD - Ingeniería en Diseño y Programación Digital</title>
+    
+    <link rel="icon" href="ssss.png" type="image/png">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="hero-section" id="inicio">
+        <nav class="navbar navbar-expand-lg custom-navbar">
+            <div class="container">
+                <a class="navbar-brand" href="#">
+                    <img src="ssss.png" alt="Logo DPD" class="navbar-logo">
+                </a>
+                <button class="navbar-toggler custom-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse justify-content-end" id="menuPrincipal">
+                    <ul class="navbar-nav align-items-center gap-3">
+                        <li class="nav-item"><a class="nav-link" href="#institucional">Institucional</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#malla">Malla Curricular</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#galeria">Galería</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#comunidad">Comunidad</a></li>
+                        <li class="nav-item"><a class="btn-contacto" href="#contacto">Contacto</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+
+        <video autoplay loop muted playsinline class="video-background">
+            <source src="video-fondo.mp4" type="video/mp4">
+        </video>
+        
+        <div class="video-overlay"></div>
+
+        <div class="container text-center text-white position-relative z-1">
+            <h1 class="hero-title headline">Ingeniería en Diseño y <br> <span class="text-cyan">Programación Digital</span></h1>
+            <p class="hero-subtitle tagline mt-3">Construyendo el futuro digital en la U.A.T.F.</p>
+            <div class="mt-4">
+                <a href="#institucional" class="btn-contacto">Conócenos</a>
+            </div>
+        </div>
+    </header>
+    
+    <section id="institucional" class="seccion-institucional py-5">
+        <div class="container py-4">
+            <div class="text-center mb-5 animar-arriba">
+                <h2 class="titulo-seccion">Nuestra <span class="text-cyan">Identidad</span></h2>
+                <div class="linea-decorativa mx-auto mt-2"></div>
+                <p class="subtitulo-seccion mt-3">Formamos profesionales de vanguardia en la Universidad Autónoma Tomás Frías.</p>
+            </div>
+
+            <div class="row mb-4 justify-content-center animar-abajo">
+                <div class="col-lg-10">
+                    <div class="tarjeta-institucional objetivo-destacado p-4 p-md-5">
+                        <div class="row align-items-center">
+                            <div class="col-md-2 text-center text-md-start mb-3 mb-md-0">
+                                <i class="fa-solid fa-bullseye fa-3x text-cyan"></i>
+                            </div>
+                            <div class="col-md-10">
+                                <h3 class="tarjeta-titulo mb-2">Objetivo Profesional</h3>
+                                <p class="tarjeta-texto mb-0">Formar profesionales íntegros y altamente capacitados, dedicados al estudio y desarrollo de la tecnología del diseño, animación, producción audiovisual, diseño publicitario, desarrollo web, tipografía y multimedia para liderar soluciones tecnológicas e innovadoras en el mercado global.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row g-4 mb-4 justify-content-center">
+                <div class="col-md-6 col-lg-5 animar-izquierda">
+                    <div class="tarjeta-institucional h-100 p-4">
+                        <div class="d-flex align-items-center mb-3">
+                            <i class="fa-solid fa-rocket text-cyan me-3 fa-xl"></i>
+                            <h3 class="tarjeta-titulo mb-0">Misión</h3>
+                        </div>
+                        <p class="tarjeta-texto">Formar profesionales creativos, emprendedores y competentes con un amplio sentido ético y humano, capaces de resolver necesidades de comunicación visual y audiovisual del entorno con identidad propia y compromiso firme con el cambio social sustentable.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-5 animar-derecha">
+                    <div class="tarjeta-institucional h-100 p-4">
+                        <div class="d-flex align-items-center mb-3">
+                            <i class="fa-solid fa-eye text-cyan me-3 fa-xl"></i>
+                            <h3 class="tarjeta-titulo mb-0">Visión</h3>
+                        </div>
+                        <p class="tarjeta-texto">Consolidarnos como un programa de prestigio nacional impulsando una mentalidad crítica abierta a nuevas formas de expresión gráfica e interactiva, con la suficiente capacidad científica y tecnológica para transformar positivamente la realidad regional.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="row justify-content-center animar-abajo mt-4">
+                <div class="col-lg-10">
+                    <div class="tarjeta-grados d-flex flex-column flex-md-row align-items-center justify-content-center p-4 gap-3">
+                        <div class="icono-tarjeta-boton">
+                            <i class="fa-solid fa-graduation-cap text-cyan fa-lg"></i>
+                        </div>
+                        <div class="d-flex flex-column flex-md-row align-items-center gap-3 text-center text-md-start w-100 justify-content-center">
+                            <p class="mb-0 text-white text-uppercase tracking-wider text-titulos-grados">
+                                <strong>Título Otorgado:</strong> <br class="d-md-none"> Ingeniero en Diseño y Programación Digital
+                            </p>
+                            <div class="linea-separadora-blanca d-none d-md-block"></div>
+                            <p class="mb-0 text-white text-uppercase tracking-wider text-titulos-grados">
+                                <strong>Diploma Académico:</strong> <br class="d-md-none"> Licenciado en Ingeniería en Diseño y Programación Digital
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="perfil" class="seccion-perfil py-5">
+        <div class="container py-4">
+            <div class="text-center mb-5 animar-arriba">
+                <h2 class="titulo-seccion">Campo <span class="text-cyan">Laboral</span></h2>
+                <div class="linea-decorativa mx-auto mt-2"></div>
+                <p class="subtitulo-seccion mt-3">Descubre las áreas donde podrás desenvolverte como profesional de excelencia.</p>
+            </div>
+
+            <div class="row g-4 justify-content-center animar-abajo">
+                <div class="col-md-6 col-lg-3">
+                    <div class="tarjeta-perfil h-100 text-center p-4">
+                        <div class="icono-perfil mb-3">
+                            <i class="fa-solid fa-laptop-code"></i>
+                        </div>
+                        <h4 class="titulo-perfil mb-3">Desarrollo de Software y Web</h4>
+                        <p class="texto-perfil mb-0">Creación de sistemas, aplicaciones móviles y sitios web dinámicos aplicando las últimas tecnologías y lenguajes de programación.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-3">
+                    <div class="tarjeta-perfil h-100 text-center p-4">
+                        <div class="icono-perfil mb-3">
+                            <i class="fa-solid fa-pen-ruler"></i>
+                        </div>
+                        <h4 class="titulo-perfil mb-3">Diseño Gráfico e Interfaces</h4>
+                        <p class="texto-perfil mb-0">Diseño de identidad visual corporativa y creación de interfaces de usuario (UI/UX) que garantizan una experiencia digital intuitiva.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-3">
+                    <div class="tarjeta-perfil h-100 text-center p-4">
+                        <div class="icono-perfil mb-3">
+                            <i class="fa-solid fa-cubes"></i>
+                        </div>
+                        <h4 class="titulo-perfil mb-3">Producción Audiovisual y 3D</h4>
+                        <p class="texto-perfil mb-0">Modelado y renderizado 3D en alta resolución, técnicas de animación y producción de material audiovisual para agencias creativas.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-3">
+                    <div class="tarjeta-perfil h-100 text-center p-4">
+                        <div class="icono-perfil mb-3">
+                            <i class="fa-solid fa-gamepad"></i>
+                        </div>
+                        <h4 class="titulo-perfil mb-3">Videojuegos y Entornos Interactivos</h4>
+                        <p class="texto-perfil mb-0">Desarrollo lógico y visual para la industria del entretenimiento digital, realidad virtual y gestión de proyectos tecnológicos.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <section class="seccion-herramientas py-5" style="background-color: #1a1a1a;">
+        <div class="container text-center">
+            <h3 class="titulo-seccion mb-4">Herramientas que <span class="text-cyan">Dominarás</span></h3>
+            
+            <p class="text-cyan small text-uppercase fw-bold mb-3 mt-4">Área de Programación</p>
+            <div class="d-flex justify-content-center flex-wrap gap-4 mb-4">
+                <div class="herramienta-icono text-secondary fs-1" title="HTML5"><i class="fa-brands fa-html5" style="color: #e34f26;"></i></div>
+                <div class="herramienta-icono text-secondary fs-1" title="CSS3"><i class="fa-brands fa-css3-alt" style="color: #1572b6;"></i></div>
+                <div class="herramienta-icono text-secondary fs-1" title="JavaScript"><i class="fa-brands fa-js" style="color: #f7df1e;"></i></div>
+                <div class="herramienta-icono text-secondary fs-1" title="Java"><i class="fa-brands fa-java" style="color: #007396;"></i></div>
+            </div>
+
+            <p class="text-cyan small text-uppercase fw-bold mb-3 mt-4">Área de Diseño y Audiovisual</p>
+            <div class="d-flex justify-content-center flex-wrap gap-4">
+                <div class="adobe-icon ps" title="Adobe Photoshop">Ps</div>
+                <div class="adobe-icon ai" title="Adobe Illustrator">Ai</div>
+                <div class="adobe-icon id" title="Adobe InDesign">Id</div>
+                <div class="adobe-icon pr" title="Adobe Premiere Pro">Pr</div>
+                <div class="adobe-icon an" title="Adobe Animate">An</div>
+            </div>
+        </div>
+    </section>
+
+    <section id="malla" class="seccion-malla py-5">
+        <div class="container py-4">
+            <div class="text-center mb-5 animar-arriba">
+                <h2 class="titulo-seccion">Plan de <span class="text-cyan">Estudios</span></h2>
+                <div class="linea-decorativa mx-auto mt-2"></div>
+                <p class="subtitulo-seccion mt-3">Explora las asignaturas distribuidas en 8 semestres de pura innovación y creatividad.</p>
+            </div>
+
+            <div class="d-flex flex-wrap justify-content-center gap-3 mb-4 animar-abajo leyenda-malla">
+                <span class="badge area-diseno"><i class="fa-solid fa-palette me-1"></i> Diseño y Arte</span>
+                <span class="badge area-prog"><i class="fa-solid fa-code me-1"></i> Programación</span>
+                <span class="badge area-interactiva"><i class="fa-solid fa-gamepad me-1"></i> Videojuegos y Web</span>
+                <span class="badge area-ciencias"><i class="fa-solid fa-calculator me-1"></i> Ciencias y Gestión</span>
+            </div>
+
+            <div class="row justify-content-center animar-abajo">
+                <div class="col-lg-10">
+                    <div class="accordion custom-accordion" id="acordeonMalla">
+
+                        <div class="accordion-item border-secondary">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed text-white" type="button" data-bs-toggle="collapse" data-bs-target="#semestreAno1">
+                                    <i class="fa-solid fa-calendar-days text-cyan me-2"></i> Primer Año (Semestre 1 y Semestre 2)
+                                </button>
+                            </h2>
+                            <div id="semestreAno1" class="accordion-collapse collapse" data-bs-parent="#acordeonMalla">
+                                <div class="accordion-body p-4 row g-3">
+                                    <div class="col-md-6 border-end border-secondary">
+                                        <h5 class="text-cyan mb-3">Semestre 1</h5>
+                                        <ul class="list-group list-group-flush list-malla">
+                                            <li class="list-group-item text-white area-diseno-item"><i class="fa-solid fa-pen-nib me-2"></i>Fundamentos de Dibujo (DPD111)</li>
+                                            <li class="list-group-item text-white area-diseno-item"><i class="fa-solid fa-compass-drafting me-2"></i>Geometría Descriptiva (DPD112)</li>
+                                            <li class="list-group-item text-white area-prog-item"><i class="fa-solid fa-terminal me-2"></i>Programación I (DPD130)</li>
+                                            <li class="list-group-item text-white area-ciencias-item"><i class="fa-solid fa-magnifying-glass me-2"></i>Métodos e Inv. (DPD141)</li>
+                                            <li class="list-group-item text-white area-ciencias-item"><i class="fa-solid fa-atom me-2"></i>Física I (FIS100)</li>
+                                            <li class="list-group-item text-white area-ciencias-item"><i class="fa-solid fa-plus-minus me-2"></i>Álgebra I (MAT100)</li>
+                                            <li class="list-group-item text-white area-ciencias-item"><i class="fa-solid fa-chart-line me-2"></i>Cálculo I (MAT101)</li>
+                                        </ul>
+                                    </div>
+                                    <div class="col-md-6 ps-md-4">
+                                        <h5 class="text-cyan mb-3">Semestre 2</h5>
+                                        <ul class="list-group list-group-flush list-malla">
+                                            <li class="list-group-item text-white area-prog-item"><i class="fa-solid fa-code-branch me-2"></i>Programación II (DPD231)</li>
+                                            <li class="list-group-item text-white area-diseno-item"><i class="fa-solid fa-landmark me-2"></i>Historia del Arte (DPD241)</li>
+                                            <li class="list-group-item text-white area-diseno-item"><i class="fa-solid fa-droplet me-2"></i>Teoría del Color (DPD242)</li>
+                                            <li class="list-group-item text-white area-diseno-item"><i class="fa-solid fa-image me-2"></i>Tratamiento de Imágenes (DPD243)</li>
+                                            <li class="list-group-item text-white area-ciencias-item"><i class="fa-solid fa-wave-square me-2"></i>Física Aplicada (FIS102)</li>
+                                            <li class="list-group-item text-white area-ciencias-item"><i class="fa-solid fa-square-root-variable me-2"></i>Cálculo II (MAT102)</li>
+                                            <li class="list-group-item text-white area-ciencias-item"><i class="fa-solid fa-table me-2"></i>Álgebra II (MAT103)</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item border-secondary mt-2">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed text-white" type="button" data-bs-toggle="collapse" data-bs-target="#semestreAno2">
+                                    <i class="fa-solid fa-calendar-days text-cyan me-2"></i> Segundo Año (Semestre 3 y Semestre 4)
+                                </button>
+                            </h2>
+                            <div id="semestreAno2" class="accordion-collapse collapse" data-bs-parent="#acordeonMalla">
+                                <div class="accordion-body p-4 row g-3">
+                                    <div class="col-md-6 border-end border-secondary">
+                                        <h5 class="text-cyan mb-3">Semestre 3</h5>
+                                        <ul class="list-group list-group-flush list-malla">
+                                            <li class="list-group-item text-white area-diseno-item"><i class="fa-solid fa-bezier-curve me-2"></i>Diseño Vectorial (DPD310)</li>
+                                            <li class="list-group-item text-white area-diseno-item"><i class="fa-solid fa-wand-magic-sparkles me-2"></i>Ilustración Digital (DPD311)</li>
+                                            <li class="list-group-item text-white area-interactiva-item"><i class="fa-solid fa-globe me-2"></i>Diseño Web I (DPD330)</li>
+                                            <li class="list-group-item text-white area-prog-item"><i class="fa-solid fa-laptop-code me-2"></i>Programación III (DPD331)</li>
+                                            <li class="list-group-item text-white area-ciencias-item"><i class="fa-solid fa-chart-simple me-2"></i>Prob. y Estadística (DPD340)</li>
+                                            <li class="list-group-item text-white area-diseno-item"><i class="fa-solid fa-font me-2"></i>Tipografía (DPD341)</li>
+                                        </ul>
+                                    </div>
+                                    <div class="col-md-6 ps-md-4">
+                                        <h5 class="text-cyan mb-3">Semestre 4</h5>
+                                        <ul class="list-group list-group-flush list-malla">
+                                            <li class="list-group-item text-white area-diseno-item"><i class="fa-solid fa-rectangle-ad me-2"></i>Diseño Publicitario (DPD410)</li>
+                                            <li class="list-group-item text-white area-camera"><i class="fa-solid fa-camera me-2 text-info"></i> Fotografía Digital (DPD411)</li>
+                                            <li class="list-group-item text-white area-diseno-item"><i class="fa-solid fa-cubes me-2"></i>Modelado 2D y 3D (DPD420)</li>
+                                            <li class="list-group-item text-white area-prog-item"><i class="fa-solid fa-vr-cardboard me-2"></i>Programación Gráfica (DPD421)</li>
+                                            <li class="list-group-item text-white area-prog-item"><i class="fa-solid fa-database me-2"></i>Base de Datos (DPD430)</li>
+                                            <li class="list-group-item text-white area-interactiva-item"><i class="fa-solid fa-window-restore me-2"></i>Diseño Web II (DPD431)</li>
+                                            <li class="list-group-item text-white area-ciencias-item"><i class="fa-solid fa-briefcase me-2"></i>Admin. Empresarial (DPD440)</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item border-secondary mt-2">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed text-white" type="button" data-bs-toggle="collapse" data-bs-target="#semestreAno3">
+                                    <i class="fa-solid fa-calendar-days text-cyan me-2"></i> Tercer Año (Semestre 5 y Semestre 6)
+                                </button>
+                            </h2>
+                            <div id="semestreAno3" class="accordion-collapse collapse" data-bs-parent="#acordeonMalla">
+                                <div class="accordion-body p-4 row g-3">
+                                    <div class="col-md-6 border-end border-secondary">
+                                        <h5 class="text-cyan mb-3">Semestre 5</h5>
+                                        <ul class="list-group list-group-flush list-malla">
+                                            <li class="list-group-item text-white area-diseno-item"><i class="fa-solid fa-object-group me-2"></i>Diagramación Digital (DPD510)</li>
+                                            <li class="list-group-item text-white area-ciencias-item"><i class="fa-solid fa-bullhorn me-2"></i>Publicidad y Marketing (DPD511)</li>
+                                            <li class="list-group-item text-white area-interactiva-item"><i class="fa-solid fa-film me-2"></i>Animación Digital I (DPD520)</li>
+                                            <li class="list-group-item text-white area-interactiva-item"><i class="fa-solid fa-code me-2"></i>Taller de Diseño Web (DPD530)</li>
+                                            <li class="list-group-item text-white area-ciencias-item"><i class="fa-solid fa-book-open me-2"></i>Metodología de la Inv. (DPD540)</li>
+                                            <li class="list-group-item text-white area-ciencias-item"><i class="fa-solid fa-comments me-2"></i>Teoría de la Com. (DPD542)</li>
+                                        </ul>
+                                    </div>
+                                    <div class="col-md-6 ps-md-4">
+                                        <h5 class="text-cyan mb-3">Semestre 6</h5>
+                                        <ul class="list-group list-group-flush list-malla">
+                                            <li class="list-group-item text-white area-interactiva-item"><i class="fa-solid fa-clapperboard me-2"></i>Animación Digital II (DPD620)</li>
+                                            <li class="list-group-item text-white area-interactiva-item"><i class="fa-solid fa-gamepad me-2"></i>Diseño de Videojuegos I (DPD621)</li>
+                                            <li class="list-group-item text-white area-prog-item"><i class="fa-solid fa-brain me-2"></i>Inteligencia Artificial (DPD622)</li>
+                                            <li class="list-group-item text-white area-diseno-item"><i class="fa-solid fa-book-journal-whills me-2"></i>Narrativa, Guion y Storyboard (DPD623)</li>
+                                            <li class="list-group-item text-white area-interactiva-item"><i class="fa-solid fa-photo-film me-2"></i>Taller de Multimedia I (DPD624)</li>
+                                            <li class="list-group-item text-white area-ciencias-item"><i class="fa-solid fa-clipboard-check me-2"></i>Evaluación de Proy. (DPD640)</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item border-secondary mt-2">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed text-white" type="button" data-bs-toggle="collapse" data-bs-target="#semestreAno4">
+                                    <i class="fa-solid fa-calendar-days text-cyan me-2"></i> Cuarto Año (Semestre 7 y Semestre 8)
+                                </button>
+                            </h2>
+                            <div id="semestreAno4" class="accordion-collapse collapse" data-bs-parent="#acordeonMalla">
+                                <div class="accordion-body p-4 row g-3">
+                                    <div class="col-md-6 border-end border-secondary">
+                                        <h5 class="text-cyan mb-3">Semestre 7</h5>
+                                        <ul class="list-group list-group-flush list-malla">
+                                            <li class="list-group-item text-white area-interactiva-item"><i class="fa-solid fa-headset me-2"></i>Diseño de Videojuegos II (DPD720)</li>
+                                            <li class="list-group-item text-white area-interactiva-item"><i class="fa-solid fa-layer-group me-2"></i>Taller de Multimedia II (DPD721)</li>
+                                            <li class="list-group-item text-white area-interactiva-item"><i class="fa-solid fa-music me-2"></i>Edición de Audio (DPD730)</li>
+                                            <li class="list-group-item text-white area-ciencias-item"><i class="fa-solid fa-scale-balanced me-2"></i>Deontología y Ética (DPD740)</li>
+                                            <li class="list-group-item text-white area-ciencias-item"><i class="fa-solid fa-certificate me-2"></i>Gestión de Calidad (DPD741)</li>
+                                            <li class="list-group-item text-white area-ciencias-item"><i class="fa-solid fa-graduation-cap me-2"></i>Taller de Graduación I (DPD742)</li>
+                                        </ul>
+                                    </div>
+                                    <div class="col-md-6 ps-md-4">
+                                        <h5 class="text-cyan mb-3">Semestre 8</h5>
+                                        <ul class="list-group list-group-flush list-malla">
+                                            <li class="list-group-item text-white area-ciencias-item"><i class="fa-solid fa-award me-2"></i>Taller de Graduación II (DPD840)</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="galeria" class="seccion-galeria py-5">
+        <div class="container py-4">
+            <div class="text-center mb-5 animar-arriba">
+                <h2 class="titulo-seccion">Proyectos <span class="text-cyan">Destacados</span></h2>
+                <div class="linea-decorativa mx-auto mt-2"></div>
+                <p class="subtitulo-seccion mt-3">Explora el talento de nuestros estudiantes y la infraestructura de nuestros laboratorios.</p>
+            </div>
+
+            <div class="swiper mi-slider-galeria animar-abajo">
+                <div class="swiper-wrapper">
+                    
+                    <div class="swiper-slide">
+                        <div class="portfolio-item">
+                            <img src="Polera.jpeg" alt="Polera" class="img-fluid portfolio-img">
+                            <div class="portfolio-overlay">
+                                <h4 class="portfolio-title">Administración Empresarial</h4>
+                                <p class="portfolio-desc">Fabricio Sebastian Relos Guzman</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <div class="portfolio-item">
+                            <img src="Fotografia.jpg" alt="Fotografía" class="img-fluid portfolio-img">
+                            <div class="portfolio-overlay">
+                                <h4 class="portfolio-title">Taller Fotografía Digital</h4>
+                                <p class="portfolio-desc">Fabricio Sebastian Relos Guzman</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <div class="portfolio-item">
+                            <img src="Packagin1.png" alt="Packaging" class="img-fluid portfolio-img">
+                            <div class="portfolio-overlay">
+                                <h4 class="portfolio-title">Diseño Vectorial</h4>
+                                <p class="portfolio-desc">Estudiantes del 3 Semestre 2025</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <div class="portfolio-item">
+                            <img src="Bob.png" alt="Bob" class="img-fluid portfolio-img">
+                            <div class="portfolio-overlay">
+                                <h4 class="portfolio-title">Modelado 2D-3D</h4>
+                                <p class="portfolio-desc">Fabricio Sebastian Relos Guzman</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="swiper-slide">
+                        <div class="portfolio-item">
+                            <video autoplay loop muted playsinline class="img-fluid portfolio-img" style="object-fit: cover; width: 100%; min-height: 230px;">
+                                <source src="Modelado 2D-3D.mp4" type="video/mp4">
+                            </video>
+                            <div class="portfolio-overlay">
+                                <h4 class="portfolio-title">Modelado 2D-3D</h4>
+                                <p class="portfolio-desc">Fabricio Sebastian Relos Guzman</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="swiper-slide">
+                        <div class="portfolio-item">
+                            <video autoplay loop muted playsinline class="img-fluid portfolio-img" style="object-fit: cover; width: 100%; min-height: 230px;">
+                                <source src="Animación Andrea.mp4" type="video/mp4">
+                            </video>
+                            <div class="portfolio-overlay">
+                                <h4 class="portfolio-title">Animación Digital</h4>
+                                <p class="portfolio-desc">Andrea Veronica Arce Quispe</p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+                <div class="swiper-pagination mt-4"></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="comunidad" class="seccion-comunidad py-5">
+        <div class="container py-4">
+            <div class="text-center mb-5 animar-arriba">
+                <h2 class="titulo-seccion">Únete a la <span class="text-cyan">Comunidad</span></h2>
+                <div class="linea-decorativa mx-auto mt-2"></div>
+                <p class="subtitulo-seccion mt-3">Toda la información que necesitas para iniciar tu camino en la U.A.T.F.</p>
+            </div>
+            
+            <div class="row g-4 justify-content-center">
+                <div class="col-lg-5 animar-izquierda">
+                    <div class="info-card h-100 p-4 p-md-5 border-cyan">
+                        <div class="d-flex align-items-center mb-4">
+                            <i class="fa-solid fa-map-location-dot fa-2x text-cyan me-3"></i>
+                            <h3 class="tarjeta-titulo mb-0">Infraestructura</h3>
+                        </div>
+                        <p class="tarjeta-texto mb-4">Las clases se desarrollan en los ambientes de la carrera de Ingeniería de Sistemas (Bloque de Aulas 3) y en los modernos espacios del Cuarto Piso del Bloque de Laboratorios.</p>
+                        
+                        <ul class="list-unstyled tarjeta-texto">
+                            <li class="mb-3"><i class="fa-solid fa-building-columns text-cyan me-2"></i> Universidad Autónoma Tomás Frías</li>
+                            <li class="mb-3"><i class="fa-solid fa-location-dot text-cyan me-2"></i> Ciudadela Universitaria, Potosí</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="col-lg-6 animar-derecha">
+                    <div class="info-card d-flex flex-column h-100 p-4 p-md-5 border-cyan">
+                        <div class="d-flex align-items-center mb-4">
+                            <i class="fa-solid fa-clipboard-list fa-2x text-cyan me-3"></i>
+                            <h3 class="tarjeta-titulo mb-0">Modalidades de Admisión</h3>
+                        </div>
+                        <p class="tarjeta-texto mb-3">Puedes iniciar tu formación profesional a través de las siguientes modalidades de ingreso:</p>
+                        
+                        <div class="row tarjeta-texto g-3 mb-4">
+                            <div class="col-md-12">
+                                <ul class="list-unstyled border-start border-cyan ps-3">
+                                    <li class="mb-2"><i class="fa-solid fa-check text-cyan me-2"></i> Prueba de Suficiencia Académica (PSA)</li>
+                                    <li class="mb-2"><i class="fa-solid fa-check text-cyan me-2"></i> Curso Preuniversitario</li>
+                                    <li class="mb-2"><i class="fa-solid fa-check text-cyan me-2"></i> Admisión Directa (Excelencia, Olimpiadas, Perfil de Investigación)</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="mb-4">
+                            <p class="tarjeta-texto mb-2" style="font-size: 0.9rem;"><strong>Contenidos mínimos para la PSA:</strong></p>
+                            <span class="badge rounded-pill badge-materia me-1 mb-1">Álgebra</span>
+                            <span class="badge rounded-pill badge-materia me-1 mb-1">Física</span>
+                            <span class="badge rounded-pill badge-materia me-1 mb-1">Aritmética</span>
+                            <span class="badge rounded-pill badge-materia me-1 mb-1">Geometría</span>
+                        </div>
+                        
+                        <div class="mt-auto text-center text-md-start">
+                            <a href="https://postulaciones.uatf.edu.bo/" target="_blank" class="btn-contacto text-center w-100 mt-2">Inscripciones en uatf.edu.bo</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="faq" class="seccion-faq py-5">
+        <div class="container py-4">
+            <div class="row mb-5 justify-content-center text-center">
+                <div class="col-lg-8">
+                    <h2 class="titulo-seccion mb-3">Preguntas Frecuentes</h2>
+                    <div class="linea-decorativa mx-auto mb-4"></div>
+                    <p class="subtitulo-seccion">Resuelve tus dudas sobre la carrera, los requisitos y tu futuro profesional en la U.A.T.F.</p>
+                </div>
+            </div>
+
+            <div class="row justify-content-center">
+                <div class="col-lg-9">
+                    <div class="accordion custom-accordion-faq" id="accordionFAQ">
+                        
+                        <div class="accordion-item mb-3 border-0 rounded-3 overflow-hidden">
+                            <h2 class="accordion-header" id="headingOne">
+                                <button class="accordion-button collapsed px-4 py-3" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="false" aria-controls="collapseOne">
+                                    ¿Necesito conocimientos previos en programación o diseño gráfico?
+                                </button>
+                            </h2>
+                            <div id="collapseOne" class="accordion-collapse collapse" aria-labelledby="headingOne" data-bs-parent="#accordionFAQ">
+                                <div class="accordion-body px-4 pb-4">
+                                    No es un requisito indispensable. La malla curricular está diseñada para llevarte desde los fundamentos básicos hasta niveles avanzados. Aprenderás desde la lógica de programación inicial hasta el manejo profesional de herramientas como Photoshop y entornos de desarrollo.
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item mb-3 border-0 rounded-3 overflow-hidden">
+                            <h2 class="accordion-header" id="headingTwo">
+                                <button class="accordion-button collapsed px-4 py-3" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                                    ¿Qué tipo de computadora necesito para la carrera?
+                                </button>
+                            </h2>
+                            <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo" data-bs-parent="#accordionFAQ">
+                                <div class="accordion-body px-4 pb-4">
+                                    Durante los primeros semestres, una computadora estándar es suficiente. Sin embargo, para materias avanzadas que requieren renderizado 4K, animaciones complejas (como stop-motion o 3D) y compilación de sistemas, te sugerimos un equipo con un buen procesador (mínimo i5 o Ryzen 5), 16GB de RAM y una tarjeta gráfica dedicada.
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item mb-3 border-0 rounded-3 overflow-hidden">
+                            <h2 class="accordion-header" id="headingThree">
+                                <button class="accordion-button collapsed px-4 py-3" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                                    ¿Cuál es el campo laboral de un Ingeniero en Diseño y Programación Digital?
+                                </button>
+                            </h2>
+                            <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree" data-bs-parent="#accordionFAQ">
+                                <div class="accordion-body px-4 pb-4">
+                                    Nuestro perfil te permite trabajar como Desarrollador Full-Stack, Diseñador UI/UX, Animador Digital, Creador de Videojuegos, o Arquitecto de Software. Puedes integrarte a empresas tecnológicas, agencias de publicidad o trabajar como profesional independiente (Freelance) a nivel global.
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item mb-3 border-0 rounded-3 overflow-hidden">
+                            <h2 class="accordion-header" id="headingFour">
+                                <button class="accordion-button collapsed px-4 py-3" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFour" aria-expanded="false" aria-controls="collapseFour">
+                                    ¿Qué modalidades de graduación están disponibles?
+                                </button>
+                            </h2>
+                            <div id="collapseFour" class="accordion-collapse collapse" aria-labelledby="headingFour" data-bs-parent="#accordionFAQ">
+                                <div class="accordion-body px-4 pb-4">
+                                    La universidad ofrece diversas modalidades reconocidas, tales como Proyecto de Grado, Tesis, Excelencia Académica y Trabajo Dirigido, permitiéndote elegir el formato que mejor se adapte a tus fortalezas y metas profesionales.
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contacto" class="seccion-contacto py-5">
+        <div class="container py-4">
+            <div class="text-center mb-5 animar-arriba">
+                <h2 class="titulo-seccion">Ponte en <span class="text-cyan">Contacto</span></h2>
+                <div class="linea-decorativa mx-auto mt-2"></div>
+                <p class="subtitulo-seccion mt-3">¿Tienes dudas sobre la PSA o el curso preuniversitario? Escríbenos directamente.</p>
+            </div>
+
+            <div class="row justify-content-center">
+                <div class="col-md-8 col-lg-6 animar-arriba">
+                    <div class="tarjeta-formulario p-4 p-md-5">
+                        <h4 class="mb-4 d-flex align-items-center gap-2" style="color: #00b4ff;">
+                            <i class="fa-solid fa-user-graduate"></i> Registro de Interesados
+                        </h4>
+                      
+                        <form id="formPostulante" autocomplete="off">
+                            <div class="mb-3">
+                                <label for="nombreCompleto" class="form-label small text-uppercase fw-bold">Nombre Completo</label>
+                                <input type="text" class="form-control input-oscuro" id="nombreCompleto" placeholder="Ej. Fabricio Relos" required>
+                            </div>
+      
+                            <div class="mb-3">
+                                <label for="correoElectronico" class="form-label small text-uppercase fw-bold">Correo Electrónico</label>
+                                <input type="email" class="form-control input-oscuro" id="correoElectronico" placeholder="fabry@gmail.com" required>
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="numeroCelular" class="form-label small text-uppercase fw-bold">Teléfono / Celular</label>
+                                <input type="tel" class="form-control input-oscuro" id="numeroCelular" placeholder="Ej. 71234567" required>
+                            </div>
+                            
+                            <div class="mb-4">
+                                <label for="modalidadIngreso" class="form-label small text-uppercase fw-bold">Modalidad de Interés</label>
+                                <select class="form-select input-oscuro" id="modalidadIngreso" required>
+                                    <option value="" disabled selected>Selecciona una opción</option>
+                                    <option value="psa">Prueba de Suficiencia Académica (PSA)</option>
+                                    <option value="preu">Curso Preuniversitario</option>
+                                    <option value="excelencia">Admisión Directa (Excelencia/Olimpiadas)</option>
+                                </select>
+                            </div>
+                    
+                            <div class="mb-3">
+                                <label for="mensajeOpcional" class="form-label small text-uppercase fw-bold">Mensaje (Opcional)</label>
+                                <textarea class="form-control input-oscuro" id="mensajeOpcional" rows="3" placeholder="Escribe alguna duda o comentario extra aquí..."></textarea>
+                            </div>
+                            
+                            <button type="submit" class="btn-contacto-enviar w-100">
+                                Enviar Solicitud <i class="fa-solid fa-paper-plane ms-1"></i>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer-institucional py-4 mt-5">
+        <div class="container">
+            <div class="row align-items-center g-3">
+                <div class="col-md-6 text-center text-md-start">
+                    <p class="mb-0 small">
+                        &copy; 2026 <a href="https://uatf.edu.bo/" target="_blank" class="enlace-universidad">Universidad Autónoma Tomás Frías</a>. Carrera de Ingeniería en Diseño y Programación Digital. Todos los derechos reservados.
+                    </p>
+                </div>
+                <div class="col-md-6 text-center text-md-end">
+                    <div class="iconos-footer-redes d-flex justify-content-center justify-content-md-end gap-3 flex-wrap">
+                        <a href="https://wa.me/59170000000" target="_blank" class="enlace-red-footer" title="WhatsApp DPD"><i class="fa-brands fa-whatsapp"></i></a>
+                        <a href="https://instagram.com/tu_cuenta_dpd" target="_blank" class="enlace-red-footer" title="Instagram DPD"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="mailto:info@uatf.edu.bo" class="enlace-red-footer" title="Correo Institucional"><i class="fa-solid fa-envelope"></i></a>
+                        <a href="https://www.facebook.com/p/Ingenieria-en-Dise%C3%B1o-y-Programacion-Digital-UATF-61553116591187/" target="_blank" class="enlace-red-footer" title="Facebook DPD"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="https://youtube.com/@ingenieriaendisenoyprogramacio?si=IYg9lYRHL8CIHDIw" target="_blank" class="enlace-red-footer" title="YouTube DPD"><i class="fa-brands fa-youtube"></i></a>
+                        <a href="https://www.tiktok.com/@disenodigital._23" target="_blank" class="enlace-red-footer" title="TikTok DPD"><i class="fa-brands fa-tiktok"></i></a>
+                        <a href="https://t.me/+HeBSY3S-DYc4Nzcx" target="_blank" class="enlace-red-footer" title="Telegram Comunidad"><i class="fa-brands fa-telegram"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/scrollreveal"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="script.js"></script>
+    <div class="progress-bar-scroll" id="progressBar"></div>
+</body>
+</html>

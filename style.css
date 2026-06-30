@@ -1,0 +1,767 @@
+/* BARRA DE NAVEGACIÓN MODERNA (Flotante sobre el video) */
+.custom-navbar {
+    background-color: transparent; /* Fondo transparente */
+    padding: 20px 0;
+    border-bottom: none; /* Sin línea divisoria */
+    position: absolute; /* Se despega del flujo y flota */
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000; /* Asegura que esté encima de todo */
+    transition: background-color 0.4s ease;
+}
+
+/* Para que el menú se vea bien sobre el video */
+.custom-navbar .nav-link {
+    color: #ffffff;
+    font-weight: 500;
+    font-size: 15px;
+    letter-spacing: 0.5px;
+    transition: color 0.3s ease;
+    text-shadow: 0 2px 4px rgba(0,0,0,0.5); /* Sombra para legibilidad sobre el video */
+}
+
+.custom-navbar .nav-link:hover {
+    color: #00b4ff;
+}
+
+.menu-icon {
+    color: #ffffff;
+    margin-left: 4px;
+    transition: transform 0.3s ease;
+}
+
+.custom-navbar .nav-link:hover .menu-icon {
+    color: #00b4ff;
+    transform: translateY(2px);
+}
+
+.navbar-logo {
+    height: 45px;
+    width: auto;
+    object-fit: contain;
+    transition: transform 0.3s ease;
+}
+
+.navbar-logo:hover {
+    transform: scale(1.05);
+}
+
+/* Estilo para el botón de contacto en la versión transparente */
+.custom-navbar .btn-contacto {
+    border-color: #ffffff; /* Borde blanco inicial */
+    color: #ffffff;
+}
+
+.custom-navbar .btn-contacto:hover {
+    background-color: #00b4ff;
+    border-color: #00b4ff;
+    color: #ffffff;
+}
+
+/* COMPONENTES GLOBALES (BOTÓN DE CONTACTO RECTÁNGULO REDONDEADO) */
+.custom-navbar .navbar-nav .btn-contacto,
+.hero-section .btn-contacto,
+.info-card a.btn-contacto,
+.btn-contacto { /* Estilo del botón personalizado */
+    display: inline-block;
+    padding: 12px 35px;
+    background-color: transparent; /* Fondo transparente inicial */
+    color: #00b4ff; /* Texto color cyan */
+    border: 2px solid #00b4ff; /* Borde cyan */
+    border-radius: 50px; /* Borde redondeado elegante */
+    font-weight: 700;
+    text-transform: uppercase;
+    text-decoration: none;
+    transition: all 0.4s ease; /* Transición suave */
+    box-shadow: 0 4px 15px rgba(0, 180, 255, 0.2);
+}
+
+/* Efecto al pasar el mouse (Hover) */
+.custom-navbar .navbar-nav .btn-contacto:hover,
+.hero-section .btn-contacto:hover,
+.info-card a.btn-contacto:hover,
+.btn-contacto:hover {
+    background-color: #00b4ff; /* Fondo se llena de color */
+    color: #ffffff; /* Texto cambia a blanco para contrastar */
+    transform: scale(1.05); /* El botón crece un poquito */
+    box-shadow: 0 0 20px rgba(0, 180, 255, 0.6); /* Brillo externo */
+}
+
+.text-cyan {
+    color: #00b4ff;
+}
+
+/* BANNER PRINCIPAL (HERO SECTION CON VIDEO) */
+.hero-section {
+    position: relative;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden; 
+    border-bottom: 4px solid #00b4ff;
+}
+
+.hero-title {
+    text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.8); /* Una sombra negra fuerte detrás */
+    font-weight: 800; /* Asegura que el texto sea grueso para que se lea bien */
+    font-size: 3.5rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 0;
+    color: #ffffff;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+.hero-subtitle {
+    text-shadow: 1px 1px 5px rgba(0, 0, 0, 0.9);
+    font-weight: 300;
+    font-size: 1.5rem;
+    color: #cccccc;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+.video-background {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    min-width: 100%;
+    min-height: 100%;
+    width: auto;
+    height: auto;
+    transform: translateX(-50%) translateY(-50%); 
+    object-fit: cover; 
+    z-index: -2; 
+}
+
+.video-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(10, 10, 20, 0.75); 
+    z-index: -1; 
+}
+
+.hero-section .container {
+    z-index: 1;
+}
+
+/* SECCIÓN INSTITUCIONAL */
+.seccion-institucional {
+    background-color: #121212; 
+    color: #ffffff;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+.titulo-seccion {
+    font-size: 2.5rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    color: #00b4ff;
+}
+
+.linea-decorativa {
+    width: 60px;
+    height: 4px;
+    background-color: #00b4ff;
+    border-radius: 2px;
+}
+
+.subtitulo-seccion {
+    color: #aaaaaa;
+    font-size: 1.1rem;
+}
+
+.tarjeta-institucional {
+    background-color: #1a1a1a;
+    border: 1px solid #2a2a2a;
+    border-radius: 12px;
+    transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.tarjeta-institucional:hover {
+    transform: translateY(-5px);
+    border-color: #00b4ff;
+    box-shadow: 0 8px 20px rgba(0, 180, 255, 0.15);
+}
+
+.objetivo-destacado {
+    border-left: 4px solid #00b4ff;
+}
+
+.tarjeta-titulo {
+    font-size: 1.3rem;
+    font-weight: 600;
+    color: #00b4ff;
+}
+
+.tarjeta-texto {
+    color: #cccccc;
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+.icono-tarjeta-boton {
+    background-color: rgba(0, 180, 255, 0.1);
+    border: 1px solid rgba(0, 180, 255, 0.2);
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.tarjeta-grados {
+    background-color: #1a1a1a;
+    border: 1px solid #2a2a2a;
+    border-radius: 12px;
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.tarjeta-grados:hover {
+    transform: translateY(-3px);
+    border-color: #00b4ff;
+}
+
+.linea-separadora-blanca {
+    width: 2px;
+    height: 35px;
+    background-color: rgba(255, 255, 255, 0.3); 
+    align-self: center;
+}
+
+.text-titulos-grados {
+    font-size: 0.85rem;
+    letter-spacing: 0.5px;
+    line-height: 1.4;
+}
+
+.text-titulos-grados strong {
+    font-size: 0.75rem;
+    letter-spacing: 1px;
+    color: #00b4ff;
+}
+
+/* ESTILOS PARA ICONOS DE HERRAMIENTAS (ADOBE Y PROGRAMACIÓN) */
+.herramienta-icono {
+    transition: transform 0.3s ease;
+    cursor: pointer;
+}
+
+.herramienta-icono:hover {
+    transform: translateY(-5px) scale(1.1);
+}
+
+/* Diseño base para imitar los iconos originales de Adobe CC */
+.adobe-icon {
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 700;
+    font-size: 1.5rem;
+    width: 60px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px; /* Adobe usa bordes ligeramente más redondeados ahora */
+    border: 3px solid; /* Borde más grueso característico de Adobe */
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4);
+    transition: all 0.3s ease;
+}
+
+/* Colores oficiales Adobe Creative Cloud */
+.adobe-icon.ps { 
+    color: #31A8FF;
+    border-color: #31A8FF; 
+    background-color: #001E36; 
+}
+
+.adobe-icon.ai { 
+    color: #FF9A00; 
+    border-color: #FF9A00; 
+    background-color: #331200;
+}
+
+.adobe-icon.id { 
+    color: #FF3366; 
+    border-color: #FF3366; 
+    background-color: #49021F;
+}
+
+.adobe-icon.pr { 
+    color: #9999FF; 
+    border-color: #9999FF; 
+    background-color: #21005E;
+}
+
+.adobe-icon.ae { 
+    color: #CC99FF; 
+    border-color: #CC99FF; 
+    background-color: #21005E;
+}
+
+.adobe-icon.an { 
+    color: #40D4FF; 
+    border-color: #40D4FF; 
+    background-color: #002633;
+}
+
+/* Efecto al pasar el mouse (Se iluminan) */
+.adobe-icon:hover {
+    transform: translateY(-5px) scale(1.1);
+    box-shadow: 0 8px 15px rgba(255, 255, 255, 0.1);
+}
+
+/* SECCIÓN MALLA CURRICULAR (#malla) */
+.seccion-malla {
+    background-color: #161616;
+    color: #ffffff;
+}
+
+.custom-accordion .accordion-item {
+    background-color: #1a1a1a;
+}
+
+.custom-accordion .accordion-button {
+    background-color: #1a1a1a;
+    box-shadow: none;
+    font-weight: 600;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.custom-accordion .accordion-button::after {
+    filter: invert(65%) sepia(85%) saturate(1850%) hue-rotate(180deg);
+}
+
+.custom-accordion .accordion-button:not(.collapsed) {
+    background-color: rgba(0, 180, 255, 0.1);
+    color: #00b4ff;
+}
+
+.list-malla .list-group-item {
+    background-color: transparent;
+    font-size: 0.95rem;
+    border-bottom: 1px solid #2a2a2a;
+    padding: 10px 5px;
+}
+
+.leyenda-malla .badge {
+    font-size: 0.85rem;
+    padding: 8px 14px;
+    border-radius: 20px;
+    font-weight: 500;
+}
+
+.area-diseno, .area-diseno-item i { color: #ff007f; }      
+.area-prog, .area-prog-item i { color: #00e676; }          
+.area-interactiva, .area-interactiva-item i { color: #00b4ff; } 
+.area-ciencias, .area-ciencias-item i { color: #ffd600; }  
+
+.area-diseno { 
+    background-color: rgba(255, 0, 127, 0.15);
+    border: 1px solid rgba(255, 0, 127, 0.3); 
+}
+.area-prog { 
+    background-color: rgba(0, 230, 118, 0.15);
+    border: 1px solid rgba(0, 230, 118, 0.3); 
+}
+.area-interactiva { 
+    background-color: rgba(0, 180, 255, 0.15);
+    border: 1px solid rgba(0, 180, 255, 0.3); 
+}
+.area-ciencias { 
+    background-color: rgba(255, 214, 0, 0.15);
+    border: 1px solid rgba(255, 214, 0, 0.3); 
+}
+
+/* SECCIÓN GALERÍA / PORTAFOLIO (#galeria) */
+:root {
+    --primary-cyan: #00b4ff;
+}
+
+/* SECCIÓN GALERÍA (ESTILO MODERNO) */
+.seccion-galeria {
+    background-color: #1a1a1a;
+    padding: 80px 0;
+    overflow: hidden;
+}
+
+.mi-slider-galeria {
+    width: 100%;
+    padding: 100px 0;
+}
+
+.swiper-slide {
+    width: 320px; 
+    height: 420px;
+    transition: transform 0.3s ease;
+}
+
+.portfolio-item {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    border-radius: 20px;
+    background: #252525;
+    border: 2px solid #333;
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.portfolio-item:hover {
+    border-color: var(--primary-cyan);
+    transform: translateY(-10px);
+}
+
+.portfolio-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.portfolio-item:hover .portfolio-img {
+    transform: scale(1.1);
+}
+
+/* Overlay */
+.portfolio-overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 30px;
+    background: linear-gradient(to top, rgba(0,0,0,0.9), transparent);
+    opacity: 0;
+    transition: opacity 0.4s ease;
+}
+
+.portfolio-item:hover .portfolio-overlay {
+    opacity: 1;
+}
+
+.portfolio-title {
+    color: #ffffff;
+    font-size: 1.2rem;
+    font-weight: 800;
+    margin-bottom: 5px;
+}
+
+.portfolio-desc {
+    color: var(--primary-cyan);
+    font-size: 0.9rem;
+    font-weight: 600;
+    margin: 0;
+}
+
+/* PAGINACIÓN MODERNA */
+.swiper-pagination-bullet {
+    background-color: #ffffff;
+    opacity: 0.5;
+    width: 10px;
+    height: 10px;
+}
+
+.mi-slider-galeria .swiper-pagination-bullet-active {
+    background-color: var(--primary-cyan);
+    opacity: 1;
+    transform: scale(1.2);
+}
+
+.mi-slider-galeria {
+    padding-bottom: 60px;
+}
+
+.swiper-button-next, 
+.swiper-button-prev {
+    color: #00b4ff;
+}
+
+/* SECCIÓN COMUNIDAD E INSCRIPCIÓN (#comunidad) */
+.seccion-comunidad {
+    background-color: #161616;
+    color: #ffffff;
+}
+
+.info-card {
+    background-color: #1a1a1a;
+    border: 1px solid #2a2a2a;
+    border-radius: 12px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.info-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+}
+
+.info-card.border-cyan {
+    border-color: rgba(0, 180, 255, 0.3);
+}
+
+.seccion-comunidad .info-card .badge.badge-materia {
+    background-color: rgba(0, 180, 255, 0.1); 
+    color: #00b4ff;
+    border: 1px solid rgba(0, 180, 255, 0.4); 
+    font-size: 0.85rem;
+    padding: 8px 14px;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+    transition: all 0.3s ease;
+}
+
+.seccion-comunidad .info-card .badge.badge-materia:hover {
+    background-color: #00b4ff;                
+    color: #000000;                                           
+    box-shadow: 0 0 12px rgba(0, 180, 255, 0.6);
+    transform: translateY(-2px);                                                 
+}
+
+/* SECCIÓN CONTACTO (FORMULARIO AL MEDIO) */
+.seccion-contacto {
+    background-color: #121212;
+    color: #ffffff;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+.seccion-contacto .tarjeta-formulario {
+    background-color: #1a1a1a;
+    border: 1px solid #00b4ff;
+    border-radius: 12px;
+}
+
+.seccion-contacto .form-label,
+.seccion-contacto p {
+    color: #ffffff;
+}
+
+.seccion-contacto .form-control.input-oscuro, 
+.seccion-contacto .form-select.input-oscuro {
+    background-color: #161616;
+    border: 1px solid #333333;
+    color: #ffffff;
+    padding: 11px 15px;
+    font-size: 0.9rem;
+    border-radius: 8px;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.seccion-contacto .input-oscuro::placeholder {
+    color: rgba(255, 255, 255, 0.4);
+}
+
+.seccion-contacto .form-control.input-oscuro:focus, 
+.seccion-contacto .form-select.input-oscuro:focus {
+    background-color: #161616;
+    border-color: #00b4ff;
+    box-shadow: 0 0 8px rgba(0, 180, 255, 0.2);
+    color: #ffffff;
+}
+
+.input-oscuro option {
+    background-color: #1a1a1a;
+    color: #ffffff;
+}
+
+textarea.input-oscuro {
+    resize: vertical;
+}
+
+.seccion-contacto .btn-contacto-enviar {
+    background-color: #00b4ff;
+    color: #000000;
+    border: none;
+    font-weight: 600;
+    font-size: 15px;
+    padding: 12px;
+    border-radius: 50px;
+    transition: all 0.3s ease;
+}
+
+.seccion-contacto .btn-contacto-enviar:hover {
+    background-color: #009cdb;
+    transform: scale(1.02);
+    box-shadow: 0 4px 15px rgba(0, 180, 255, 0.3);
+}
+
+/* SECCIÓN PERFIL DEL TITULADO */
+.seccion-perfil {
+    background-color: #161616; /* Fondo alterno para separar de otras secciones */
+    color: #ffffff;
+}
+
+.tarjeta-perfil {
+    background-color: #1a1a1a;
+    border: 1px solid #2a2a2a;
+    border-radius: 12px;
+    transition: transform 0.4s ease, box-shadow 0.4s ease, border-color 0.4s ease;
+}
+
+.tarjeta-perfil:hover {
+    transform: translateY(-8px);
+    border-color: #00b4ff;
+    box-shadow: 0 10px 25px rgba(0, 180, 255, 0.15);
+}
+
+.icono-perfil {
+    width: 70px;
+    height: 70px;
+    background-color: rgba(0, 180, 255, 0.1);
+    color: #00b4ff;
+    font-size: 2rem;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.4s ease, background-color 0.4s ease, color 0.4s ease;
+}
+
+/* Efecto divertido para el icono al pasar el mouse por la tarjeta */
+.tarjeta-perfil:hover .icono-perfil {
+    background-color: #00b4ff;
+    color: #000000;
+    transform: scale(1.1) rotate(5deg);
+}
+
+.titulo-perfil {
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: #ffffff;
+}
+
+.texto-perfil {
+    font-size: 0.9rem;
+    color: #aaaaaa;
+    line-height: 1.6;
+}
+
+/* SECCIÓN PREGUNTAS FRECUENTES (FAQ) */
+.seccion-faq {
+    background-color: #161616;
+    color: #ffffff;
+}
+
+/* Diseño de caja separada para cada pregunta */
+.custom-accordion-faq .accordion-item {
+    background-color: #1a1a1a;
+    border: 1px solid #2a2a2a !important;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.custom-accordion-faq .accordion-item:hover {
+    transform: translateY(-2px);
+    border-color: #00b4ff !important;
+}
+
+/* Estilo del botón de la pregunta */
+.custom-accordion-faq .accordion-button {
+    background-color: #1a1a1a;
+    color: #ffffff;
+    font-weight: 600;
+    font-size: 1.05rem;
+    box-shadow: none;
+    transition: color 0.3s ease;
+}
+
+/* Color Celeste al abrir la pregunta */
+.custom-accordion-faq .accordion-button:not(.collapsed) {
+    background-color: rgba(0, 180, 255, 0.05);
+    color: #00b4ff;
+    border-bottom: 1px solid #2a2a2a;
+}
+
+/* Flecha nativa celeste */
+.custom-accordion-faq .accordion-button::after {
+    filter: invert(65%) sepia(85%) saturate(1850%) hue-rotate(180deg);
+}
+
+/* Cuerpo de la respuesta */
+.custom-accordion-faq .accordion-body {
+    background-color: #1a1a1a;
+    color: #cccccc;
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+/* ESTILOS COHESIVOS PARA EL FOOTER INSTITUCIONAL */
+.footer-institucional {
+    background-color: #1a1a1a; 
+    border-top: 1px solid #333333;
+    padding: 24px 0;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+.footer-institucional p {
+    color: #b0b0b0;
+}
+
+.enlace-universidad {
+    color: #00b4ff;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.enlace-universidad:hover {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
+.enlace-red-footer {
+    color: #ffffff;
+    font-size: 16px;
+    width: 42px;
+    height: 42px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    background-color: #252525;
+    transition: all 0.3s ease;
+    text-decoration: none;
+}
+
+.enlace-red-footer:hover {
+    color: #000000;
+    background-color: #00b4ff; 
+    transform: translateY(-4px); 
+    box-shadow: 0 4px 14px rgba(0, 180, 255, 0.4);
+}
+
+.progress-bar-scroll {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 0%;
+    height: 4px;
+    background: #00b4ff;
+    z-index: 9999;
+    transition: width 0.1s ease;
+}
+
+/* AJUSTES PARA CELULARES (RESPONSIVE) */
+@media (max-width: 768px) {
+    /* Achicamos el título principal en celulares */
+    .hero-title {
+        font-size: 2rem;
+    }
+    
+    /* Achicamos el subtítulo un poco */
+    .hero-subtitle {
+        font-size: 1.1rem;
+    }
+
+    /* Damos un poco más de espacio a los lados en el celular */
+    .seccion-contacto .tarjeta-formulario,
+    .tarjeta-institucional,
+    .info-card {
+        padding: 1.5rem !important;
+    }
+}
